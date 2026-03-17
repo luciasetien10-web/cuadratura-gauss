@@ -1,0 +1,23 @@
+Gauss quadrature calculations for 2D finite elements:
+
+Weights:
+w1 = 1
+w2 = 1
+
+Locations:
+eta = sqrt(3)/3
+xi = sqrt(3)/3
+
+Calculations:
+
+1. Point (xi, eta): (sqrt(3)/3, sqrt(3)/3)
+   Weight = w1 * w2 = 1 * 1 = 1
+
+2. Point (-xi, eta): (-sqrt(3)/3, sqrt(3)/3)
+   Weight = w1 * w2 = 1 * 1 = 1
+
+3. Point (xi, -eta): (sqrt(3)/3, -sqrt(3)/3)
+   Weight = w1 * w2 = 1 * 1 = 1
+
+4. Point (-xi, -eta): (-sqrt(3)/3, -sqrt(3)/3)
+   Weight = w1 * w2 = 1 * 1 = 1
